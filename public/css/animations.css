@@ -1,0 +1,296 @@
+/* Animation Styles - Keyframes and transitions */
+
+/* Hero Icon Animations */
+@keyframes hero-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+}
+
+@keyframes hero-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.18); }
+}
+
+@keyframes hero-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px) scale(1.05); }
+}
+
+@keyframes hero-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes hero-glow {
+    0%, 100% { filter: drop-shadow(0 0 0 var(--primary-color)); }
+    50% { filter: drop-shadow(0 0 16px var(--primary-color)); }
+}
+
+.hero-anim-icon.icon-bounce i { 
+    animation: hero-bounce 1.6s infinite; 
+}
+
+.hero-anim-icon.icon-pulse i { 
+    animation: hero-pulse 1.8s infinite; 
+}
+
+.hero-anim-icon.icon-float i { 
+    animation: hero-float 2.2s infinite; 
+}
+
+.hero-anim-icon.icon-spin i { 
+    animation: hero-spin 2.5s linear infinite; 
+}
+
+.hero-anim-icon.icon-glow i { 
+    animation: hero-glow 1.7s infinite; 
+}
+
+.hero-anim-icon i {
+    color: var(--text-secondary);
+    opacity: 0.92;
+    transition: all var(--transition-normal);
+}
+
+.hero-anim-icon i:hover {
+    color: var(--primary-color);
+    filter: drop-shadow(0 0 12px var(--primary-color));
+}
+
+/* Fade In Animations */
+@keyframes fadeInUp {
+    0% { 
+        opacity: 0; 
+        transform: translateY(40px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes fadeInLeft {
+    0% { 
+        opacity: 0; 
+        transform: translateX(-40px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateX(0); 
+    }
+}
+
+@keyframes fadeInRight {
+    0% { 
+        opacity: 0; 
+        transform: translateX(40px); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateX(0); 
+    }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* Scale Animations */
+@keyframes scaleIn {
+    0% { 
+        opacity: 0; 
+        transform: scale(0.8); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: scale(1); 
+    }
+}
+
+@keyframes scaleInBounce {
+    0% { 
+        opacity: 0; 
+        transform: scale(0.3); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scale(1.05); 
+    }
+    70% { 
+        transform: scale(0.9); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: scale(1); 
+    }
+}
+
+/* Slide Animations */
+@keyframes slideInDown {
+    0% { 
+        opacity: 0; 
+        transform: translateY(-100%); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+@keyframes slideInUp {
+    0% { 
+        opacity: 0; 
+        transform: translateY(100%); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* Rotation Animations */
+@keyframes rotateIn {
+    0% { 
+        opacity: 0; 
+        transform: rotate(-200deg); 
+    }
+    100% { 
+        opacity: 1; 
+        transform: rotate(0); 
+    }
+}
+
+/* Utility Animation Classes */
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.fade-in-left {
+    animation: fadeInLeft 0.8s ease-out;
+}
+
+.fade-in-right {
+    animation: fadeInRight 0.8s ease-out;
+}
+
+.scale-in {
+    animation: scaleIn 0.5s ease-out;
+}
+
+.scale-in-bounce {
+    animation: scaleInBounce 0.8s ease-out;
+}
+
+.slide-in-down {
+    animation: slideInDown 0.6s ease-out;
+}
+
+.slide-in-up {
+    animation: slideInUp 0.6s ease-out;
+}
+
+.rotate-in {
+    animation: rotateIn 0.8s ease-out;
+}
+
+/* Delayed Animations */
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+.delay-5 { animation-delay: 0.5s; }
+
+/* Hover Effects */
+.hover-lift {
+    transition: transform var(--transition-normal);
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.hover-scale {
+    transition: transform var(--transition-normal);
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.hover-glow {
+    transition: all var(--transition-normal);
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 20px rgba(79, 140, 255, 0.4);
+}
+
+/* Loading Animations */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% { transform: translateY(0); }
+    40%, 43% { transform: translateY(-30px); }
+    70% { transform: translateY(-15px); }
+    90% { transform: translateY(-4px); }
+}
+
+.spin {
+    animation: spin 1s linear infinite;
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+.bounce {
+    animation: bounce 2s infinite;
+}
+
+/* Smooth Transitions */
+.smooth-transition {
+    transition: all var(--transition-normal);
+}
+
+.smooth-transition-slow {
+    transition: all var(--transition-slow);
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .hero-anim-icon i {
+        animation: none !important;
+    }
+    
+    .fade-in-up,
+    .fade-in,
+    .scale-in,
+    .slide-in-down,
+    .slide-in-up {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}

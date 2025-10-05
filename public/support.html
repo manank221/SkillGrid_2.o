@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - SkillGrid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body style="background:#14171c; color:#e2e8f0;">
+    <!-- Navigation -->
+    <nav class="custom-navbar">
+      <div class="navbar-section navbar-left">
+        <a href="/" class="navbar-logo">
+          <img src="/skillgrid_logo.png" alt="SkillGrid logo" />
+        </a>
+      </div>
+      <button class="navbar-toggler d-lg-none" id="navbarToggler" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="navbar-section navbar-menu" id="navbarMenu">
+        <a href="/" class="navbar-link">Home</a>
+        <a href="#about" class="navbar-link">About</a>
+        <div class="navbar-link navbar-dropdown" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false">
+          Services <span class="arrow">&#9662;</span>
+          <div class="dropdown-menu-custom">
+            <a href="/web_design.html">Web Design</a>
+            <a href="/notes.html">Notes</a>
+            <a href="/content_writing.html">Content Writing</a>
+            <a href="/translation.html">Translation</a>
+            <a href="/counselling.html">Counselling</a>
+            <a href="/logo_poster_design.html">Logo & Poster Design</a>
+          </div>
+        </div>
+        <a href="/testimonials" class="navbar-link">Testimonials</a>
+        <a href="/faq" class="navbar-link">FAQ</a>
+      </div>
+      <div class="navbar-section navbar-actions">
+        <a href="/support.html" class="navbar-action" style="color:#4f8cff;"><i class="fas fa-life-ring"></i> Support</a>
+        <a href="/contact" class="navbar-btn">Book Our Service</a>
+      </div>
+    </nav>
+
+    <!-- Support Hero Section -->
+    <section class="py-5" style="background:linear-gradient(120deg,#181c23 60%,#1e2746 100%);">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3" style="background:linear-gradient(90deg,#4f8cff 60%,#38bdf8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Support</h1>
+            <p class="lead mb-4" style="color:#4f8cff;">We're here to help! Reach out with your questions, issues, or feedback.</p>
+            <div class="d-flex justify-content-center gap-3 mb-2">
+                <a href="/faq" class="btn btn-outline-primary">FAQ</a>
+                <a href="/contact" class="btn btn-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="card shadow-lg border-0" style="background:#20232b; color:#e2e8f0;">
+                        <div class="card-body p-4">
+                            <h3 class="mb-3" style="color:#4f8cff;">Send Us a Message</h3>
+                            <form id="supportForm">
+                                <div class="mb-3">
+                                    <label for="supportName" class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="supportName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="supportEmail" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="supportEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="supportMessage" class="form-label">Message</label>
+                                    <textarea class="form-control" id="supportMessage" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-100">Submit</button>
+                            </form>
+                            <div id="supportMsg" class="small mt-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>SkillGrid</h5>
+                    <p>Professional services for all your needs. Quality, reliability, and excellence in everything we do.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="text-white-50">Home</a></li>
+                        <li><a href="/contact" class="text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Contact</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="mailto:skillgrid@example.com" class="text-white-50"><i class="fas fa-envelope me-2"></i>skillgrid@example.com</a></li>
+                        <li><a href="tel:+918604807356" class="text-white-50"><i class="fas fa-phone me-2"></i>+91 86048 07356</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="text-center">
+                <p>&copy; 2024 SkillGrid. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Simple support form handler (no backend integration)
+    document.getElementById('supportForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('supportMsg').textContent = 'Thank you for reaching out! We will get back to you soon.';
+        document.getElementById('supportForm').reset();
+    });
+    </script>
+</body>
+</html> 

@@ -1,0 +1,439 @@
+/* Component Styles - Buttons, Cards, Forms */
+
+/* Buttons - Accessible */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem 2.2rem;
+    border-radius: var(--radius-xl);
+    font-weight: var(--font-weight-semibold);
+    font-size: 1.1rem;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: var(--shadow-sm);
+    text-decoration: none;
+    gap: 0.5rem;
+    min-height: 44px; /* WCAG minimum touch target */
+    position: relative;
+}
+
+.btn:focus {
+    outline: 2px solid var(--primary-accessible);
+    outline-offset: 2px;
+}
+
+.btn:focus-visible {
+    outline: 2px solid var(--primary-accessible);
+    outline-offset: 2px;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: var(--text-primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-outline:hover {
+    background: var(--primary-color);
+    color: var(--text-primary);
+}
+
+.btn-lg {
+    padding: 1.1rem 2.8rem;
+    font-size: 1.25rem;
+}
+
+.btn-sm {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* Cards */
+.card {
+    background: var(--background-card);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: all var(--transition-normal);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+}
+
+.card-body {
+    padding: var(--spacing-lg);
+}
+
+.card-title {
+    color: var(--text-primary);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.card-text {
+    color: var(--text-muted);
+}
+
+/* Service Cards */
+.service-card {
+    background: var(--background-lighter);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl) var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: all var(--transition-normal);
+    border: 1px solid var(--border-color);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: var(--spacing-sm);
+}
+
+.service-card h3, .service-card h4 {
+    color: var(--text-primary);
+    font-size: 1.3rem;
+    margin-bottom: 0.7rem;
+}
+
+.service-card p {
+    color: var(--text-muted);
+    font-size: 1rem;
+    flex-grow: 1;
+    margin-bottom: var(--spacing-md);
+}
+
+/* Forms - Accessible */
+.form-group {
+    margin-bottom: var(--spacing-md);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: var(--spacing-xs);
+    color: var(--text-accessible);
+    font-weight: var(--font-weight-medium);
+    font-size: 1rem;
+}
+
+.form-label.required::after {
+    content: " *";
+    color: #ef4444;
+    font-weight: bold;
+}
+
+.form-control, .form-select {
+    width: 100%;
+    padding: 0.85rem 1.1rem;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 1.08rem;
+    background: var(--background-card);
+    color: var(--text-accessible);
+    transition: all var(--transition-normal);
+    min-height: 44px; /* WCAG minimum touch target */
+}
+
+.form-control:focus, .form-select:focus {
+    outline: 2px solid var(--primary-accessible);
+    outline-offset: 2px;
+    border-color: var(--primary-accessible);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+    background: var(--background-card);
+    color: var(--text-primary);
+}
+
+.form-control::placeholder {
+    color: var(--text-muted);
+    opacity: 0.8;
+}
+
+.form-control:invalid {
+    border-color: #ef4444;
+}
+
+.form-control:invalid:focus {
+    outline-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Form validation messages */
+.invalid-feedback {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    color: #ef4444;
+}
+
+.valid-feedback {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    color: #10b981;
+}
+
+/* News Cards */
+.news-card {
+    background: var(--background-lighter);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: all var(--transition-normal);
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.news-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-color);
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-card-body {
+    padding: var(--spacing-md);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-meta {
+    color: var(--secondary-color);
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+    font-weight: var(--font-weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.news-title {
+    color: var(--text-primary);
+    font-size: 1.15rem;
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.3;
+    transition: color var(--transition-normal);
+}
+
+.news-card:hover .news-title {
+    color: var(--primary-color);
+}
+
+/* Filter Buttons */
+.filter-btn {
+    background: var(--background-card);
+    color: var(--text-primary);
+    border: none;
+    border-radius: var(--radius-xl);
+    padding: 0.6rem 1.5rem;
+    margin: 0 0.3rem 0.7rem 0.3rem;
+    font-weight: var(--font-weight-semibold);
+    font-size: 1.05rem;
+    transition: all var(--transition-normal);
+    box-shadow: var(--shadow-sm);
+    outline: none;
+    cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:focus,
+.filter-btn:hover {
+    background: var(--primary-color);
+    color: var(--text-primary);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+/* Loading States */
+.loading {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .btn {
+        padding: 0.7rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .btn-lg {
+        padding: 0.9rem 2rem;
+        font-size: 1.1rem;
+    }
+    
+    .service-card {
+        padding: var(--spacing-lg) var(--spacing-sm);
+    }
+    
+    .card-body {
+        padding: var(--spacing-md);
+    }
+}/*
+ Mobile Touch Target Improvements */
+@media (max-width: 768px) {
+    /* Ensure all interactive elements meet 44px minimum */
+    .btn, 
+    .navbar-link, 
+    .dropdown-menu-custom a,
+    .filter-btn,
+    .form-control,
+    .form-select {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* Larger touch targets for small buttons */
+    .btn-sm {
+        min-height: 44px;
+        padding: 0.8rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    /* Improve card interactions */
+    .service-card,
+    .news-card,
+    .portfolio-card {
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        cursor: pointer;
+        -webkit-tap-highlight-color: rgba(79, 140, 255, 0.2);
+    }
+    
+    /* Better form interactions */
+    .form-control,
+    .form-select {
+        padding: 1rem 1.2rem;
+        font-size: 16px; /* Prevent iOS zoom */
+        border-radius: var(--radius-md);
+    }
+    
+    /* Improve link spacing */
+    .footer a,
+    .modal-nav-btn {
+        padding: 0.8rem 1rem;
+        margin: 0.2rem;
+        display: inline-block;
+        min-height: 44px;
+        line-height: 1.2;
+    }
+    
+    /* Social media icons */
+    .footer-social a {
+        width: 48px;
+        height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0.5rem;
+    }
+    
+    /* Accordion improvements */
+    .accordion-button {
+        padding: 1.2rem 1.5rem;
+        font-size: 1.1rem;
+        min-height: 60px;
+    }
+    
+    /* Tab improvements */
+    .nav-tabs .nav-link {
+        padding: 1rem 1.5rem;
+        margin: 0.2rem;
+        min-height: 48px;
+    }
+}
+
+/* Touch feedback */
+@media (hover: none) and (pointer: coarse) {
+    .btn:active,
+    .service-card:active,
+    .news-card:active,
+    .portfolio-card:active {
+        transform: scale(0.98);
+        transition: transform 0.1s ease;
+    }
+    
+    .navbar-link:active {
+        background: rgba(79, 140, 255, 0.2);
+        border-radius: var(--radius-sm);
+    }
+}
+
+/* Prevent text selection on touch */
+.btn,
+.navbar-link,
+.service-card,
+.news-card,
+.portfolio-card {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Allow text selection in content areas */
+.service-card p,
+.news-card p,
+.portfolio-desc,
+.card-text {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}

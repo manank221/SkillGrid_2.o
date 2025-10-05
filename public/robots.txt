@@ -1,0 +1,55 @@
+# SkillGrid - Robots.txt
+# https://skillgrid.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow private areas
+Disallow: /api/
+Disallow: /database/
+Disallow: /routes/
+Disallow: /scripts/
+Disallow: /node_modules/
+
+# Allow specific API endpoints
+Allow: /api/contact
+
+# Disallow temporary and cache files
+Disallow: /*.tmp$
+Disallow: /*.cache$
+Disallow: /*.log$
+
+# Allow CSS and JS files for proper rendering
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /webfonts/
+
+# Sitemap location
+Sitemap: https://skillgrid.com/sitemap.xml
+
+# Crawl delay (optional - be respectful to search engines)
+Crawl-delay: 1
+
+# Specific rules for different bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+# Block bad bots (optional)
+User-agent: BadBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /

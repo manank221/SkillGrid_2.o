@@ -1,0 +1,4 @@
+sports_news = 'https://sports.ndtv.com/'
+tech_news  = 'https://techcrunch.com/'
+national_news = 'https://timesofindia.indiatimes.com/india'
+international_news = 'https://www.thehindu.com/news/international/'

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - SkillGrid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .pricing-section { padding: 100px 0 60px 0; }
+        .pricing-card {
+            background: rgba(24, 28, 40, 0.93);
+            border-radius: 2rem;
+            box-shadow: 0 8px 32px 0 #2563eb33, 0 2px 8px 0 #60a5fa22;
+            border: 1.5px solid #233a6b33;
+            padding: 2.2rem 1.5rem 2rem 1.5rem;
+            color: #f3f6fa;
+            margin-bottom: 2rem;
+            transition: box-shadow 0.3s, border 0.3s, background 0.3s, transform 0.25s;
+            opacity: 0;
+            transform: translateY(40px) scale(0.98);
+            animation: pricingIn 1.1s cubic-bezier(.39,.575,.56,1) forwards;
+        }
+        .pricing-card:nth-child(1) { animation-delay: 0.1s; }
+        .pricing-card:nth-child(2) { animation-delay: 0.3s; }
+        .pricing-card:nth-child(3) { animation-delay: 0.5s; }
+        .pricing-card:nth-child(4) { animation-delay: 0.7s; }
+        @keyframes pricingIn {
+            to { opacity: 1; transform: none; }
+        }
+        .pricing-title {
+            font-size: 1.3rem; font-weight: 700; color: #60a5fa; margin-bottom: 0.7rem;
+        }
+        .pricing-price {
+            font-size: 2.2rem; font-weight: 800; color: #f59e0b; margin-bottom: 0.7rem;
+        }
+        .pricing-features {
+            list-style: none; padding: 0; margin-bottom: 1.2rem;
+        }
+        .pricing-features li {
+            color: #b6bedc; font-size: 1.08rem; margin-bottom: 0.5rem;
+        }
+        .pricing-cta {
+            margin-top: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="custom-navbar">
+      <div class="navbar-section navbar-left">
+        <a href="/" class="navbar-logo">
+          <img src="/skillgrid_logo.png" alt="SkillGrid logo" />
+        </a>
+      </div>
+      <div class="navbar-section navbar-menu">
+        <a href="/" class="navbar-link">Home</a>
+        <a href="#about" class="navbar-link">About</a>
+        <div class="navbar-link navbar-dropdown">
+          Services <span class="arrow">&#9662;</span>
+          <div class="dropdown-menu-custom">
+            <a href="/web_design.html">Web Design</a>
+            <a href="/notes.html">Notes</a>
+            <a href="/content_writing.html">Content Writing</a>
+            <a href="/translation.html">Translation</a>
+            <a href="/counselling.html">Counselling</a>
+            <a href="/logo_poster_design.html">Logo & Poster Design</a>
+          </div>
+        </div>
+        <a href="/testimonials" class="navbar-link">Testimonials</a>
+        <a href="/faq" class="navbar-link">FAQ</a>
+      </div>
+      <div class="navbar-section navbar-actions">
+        <a href="#" class="navbar-action"><i class="fas fa-life-ring"></i> Support <span class="arrow">&#9662;</span></a>
+        <a href="/contact" class="navbar-btn">Book a Service</a>
+      </div>
+    </nav>
+
+    <main class="container pricing-section" id="main-content">
+        <h1 class="text-center mb-5 portfolio-title">Our Pricing</h1>
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-3">
+                <div class="pricing-card">
+                    <div class="pricing-title"><i class="fas fa-laptop-code me-2" aria-hidden="true"></i>Web Design</div>
+                    <div class="pricing-price">₹9,999+</div>
+                    <ul class="pricing-features">
+                        <li>Modern, responsive design</li>
+                        <li>Up to 5 pages</li>
+                        <li>Basic SEO included</li>
+                        <li>1 month free support</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="/contact" class="btn btn-primary w-100">Get Started</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="pricing-card">
+                    <div class="pricing-title"><i class="fas fa-pen-fancy me-2" aria-hidden="true"></i>Content Writing</div>
+                    <div class="pricing-price">₹1,499+</div>
+                    <ul class="pricing-features">
+                        <li>SEO-optimized articles</li>
+                        <li>Up to 1000 words</li>
+                        <li>2 revisions included</li>
+                        <li>Quick turnaround</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="/contact" class="btn btn-primary w-100">Get Started</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="pricing-card">
+                    <div class="pricing-title"><i class="fas fa-language me-2" aria-hidden="true"></i>Translation</div>
+                    <div class="pricing-price">₹999+</div>
+                    <ul class="pricing-features">
+                        <li>Professional translation</li>
+                        <li>Up to 1000 words</li>
+                        <li>Multiple languages</li>
+                        <li>Fast delivery</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="/contact" class="btn btn-primary w-100">Get Started</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="pricing-card">
+                    <div class="pricing-title"><i class="fas fa-palette me-2" aria-hidden="true"></i>Logo & Poster Design</div>
+                    <div class="pricing-price">₹2,499+</div>
+                    <ul class="pricing-features">
+                        <li>Custom logo/poster</li>
+                        <li>3 initial concepts</li>
+                        <li>2 revisions included</li>
+                        <li>High-res files</li>
+                    </ul>
+                    <div class="pricing-cta">
+                        <a href="/contact" class="btn btn-primary w-100">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>SkillGrid</h5>
+                    <p>Professional services for all your needs. Quality, reliability, and excellence in everything we do.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="text-white-50">Home</a></li>
+                        <li><a href="/contact" class="text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6>Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="/services/web_design" class="text-white-50">Web Design</a></li>
+                        <li><a href="/services/content_writing" class="text-white-50">Content Writing</a></li>
+                        <li><a href="/services/translation" class="text-white-50">Translation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="text-center">
+                <p>&copy; 2024 SkillGrid. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 

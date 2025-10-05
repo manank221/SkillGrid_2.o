@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - SkillGrid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation (reuse main navbar) -->
+    <nav class="custom-navbar">
+      <div class="navbar-section navbar-left">
+        <a href="/" class="navbar-logo">
+          <img src="/skillgrid_logo.png" alt="SkillGrid logo" />
+        </a>
+      </div>
+      <div class="navbar-section navbar-menu" id="navbarMenu">
+        <a href="/" class="navbar-link">Home</a>
+        <a href="/services.html" class="navbar-link">Services</a>
+        <a href="/portfolio" class="navbar-link">Portfolio</a>
+        <a href="/testimonials" class="navbar-link">Testimonials</a>
+        <a href="/faq" class="navbar-link">FAQ</a>
+        <a href="/support.html" class="navbar-action">Support</a>
+      </div>
+      <div class="navbar-section navbar-actions">
+        <div id="authSection"></div>
+        <a href="/contact" class="navbar-btn">Book Our Service</a>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <div class="card glass-card shadow-lg profile-card">
+            <div class="card-body">
+              <div class="text-center mb-4">
+                <img id="avatarPreview" src="/avatars/avatar1.svg" alt="Avatar" class="rounded-circle shadow avatar-img mb-2" width="110" height="110" style="object-fit:cover; border:4px solid #4f8cff33; background:#fff;">
+                <form id="avatarForm" class="mt-2">
+                  <div class="d-flex flex-wrap justify-content-center gap-2 mb-2" id="avatarOptions">
+                    <label class="avatar-option">
+                      <input type="radio" name="avatar" value="avatar1.svg" checked hidden>
+                      <img src="/avatars/avatar1.svg" alt="Avatar 1" class="avatar-thumb rounded-circle border border-2">
+                    </label>
+                    <label class="avatar-option">
+                      <input type="radio" name="avatar" value="avatar2.svg" hidden>
+                      <img src="/avatars/avatar2.svg" alt="Avatar 2" class="avatar-thumb rounded-circle border border-2">
+                    </label>
+                    <label class="avatar-option">
+                      <input type="radio" name="avatar" value="avatar3.svg" hidden>
+                      <img src="/avatars/avatar3.svg" alt="Avatar 3" class="avatar-thumb rounded-circle border border-2">
+                    </label>
+                    <label class="avatar-option">
+                      <input type="radio" name="avatar" value="avatar4.svg" hidden>
+                      <img src="/avatars/avatar4.svg" alt="Avatar 4" class="avatar-thumb rounded-circle border border-2">
+                    </label>
+                  </div>
+                  <button type="submit" class="btn btn-outline-primary btn-sm">Save Avatar</button>
+                  <div id="avatarMsg" class="mt-2"></div>
+                </form>
+              </div>
+              <h2 class="card-title mb-4 text-center">Your Profile</h2>
+              <form id="profileForm" autocomplete="off">
+                <div class="mb-3">
+                  <label for="profileUsername" class="form-label">Username</label>
+                  <input type="text" class="form-control" id="profileUsername" name="username" required>
+                </div>
+                <div class="mb-3">
+                  <label for="profileEmail" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="profileEmail" name="email" required>
+                </div>
+                <div class="mb-3">
+                  <label for="profilePhone" class="form-label">Phone Number</label>
+                  <input type="text" class="form-control" id="profilePhone" name="phone_number">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Update Profile</button>
+                <div id="profileMsg" class="mt-3"></div>
+              </form>
+              <hr class="my-4">
+              <h4 class="mb-3 text-center">Change Password</h4>
+              <form id="passwordForm" autocomplete="off">
+                <div class="mb-3">
+                  <label for="currentPassword" class="form-label">Current Password</label>
+                  <input type="password" class="form-control" id="currentPassword" name="currentPassword" required>
+                </div>
+                <div class="mb-3">
+                  <label for="newPassword" class="form-label">New Password</label>
+                  <input type="password" class="form-control" id="newPassword" name="newPassword" required minlength="6">
+                </div>
+                <div class="mb-3">
+                  <label for="confirmPassword" class="form-label">Confirm New Password</label>
+                  <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" required minlength="6">
+                </div>
+                <button type="submit" class="btn btn-outline-primary w-100">Change Password</button>
+                <div id="passwordMsg" class="mt-3"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/profile.js"></script>
+</body>
+</html> 
